@@ -1,0 +1,9 @@
+{
+  "slug": "fedavg-neyman-optimal-drift-sampling",
+  "title": "Neyman-optimal drift-aware client sampling (minimum-variance allocation, not size-proportional)",
+  "parent_arxiv": "1602.05629",
+  "lens": "Estimation theory & variance reduction",
+  "kind": "experimental",
+  "started": "2026-06-26",
+  "github_url": "https://github.com/pleyva2004/fedavg-neyman-optimal-drift-sampling"
+}
